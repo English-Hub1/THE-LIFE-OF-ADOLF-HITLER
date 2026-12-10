@@ -1,0 +1,8 @@
+{
+  "name": "The Life of Adolf Hitler — Expanded Edition",
+  "description": "Expanded 55,991-word historical biography by Walusimbi Leon with four-part Kokoro TTS audiobook scripts, cover artwork, YouTube metadata, and automated video pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
